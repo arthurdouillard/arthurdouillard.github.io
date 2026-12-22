@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — Zdravey</title>
+    <meta name="description" content="Support and frequently asked questions for Zdravey for iPhone, including iCloud sync, offline usage, backups, and contact information.">
+    <link rel="icon" type="image/png" href="/zdravey/icon.png">
+    <link rel="apple-touch-icon" href="/zdravey/icon.png">
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg-body: #f8fafc;
+            --bg-card: #ffffff;
+            --border: #e2e8f0;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --accent: #0d7a5f;
+            --accent-hover: #0a634d;
+            --accent-soft: #ecfdf5;
+            --accent-border: #a7f3d0;
+            --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 8px 24px rgba(15, 23, 42, 0.04);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-body: #0f172a;
+                --bg-card: #1e293b;
+                --border: #334155;
+                --text-primary: #f8fafc;
+                --text-secondary: #cbd5e1;
+                --text-muted: #94a3b8;
+                --accent: #34d399;
+                --accent-hover: #6ee7b7;
+                --accent-soft: rgba(16, 185, 129, 0.14);
+                --accent-border: rgba(52, 211, 153, 0.35);
+                --shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.25);
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .site-header {
+            background-color: var(--bg-card);
+            border-bottom: 1px solid var(--border);
+            padding: 0.9rem 1.25rem;
+        }
+
+        .header-inner {
+            max-width: 780px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .brand-link {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .brand-link:hover {
+            color: var(--accent);
+        }
+
+        .header-nav {
+            display: flex;
+            gap: 1.15rem;
+            font-size: 0.95rem;
+        }
+
+        .header-nav a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .header-nav a:hover,
+        .header-nav a[aria-current="page"] {
+            color: var(--accent);
+        }
+
+        main {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 2.25rem 1.25rem 3.5rem;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 1.75rem 2rem;
+            box-shadow: var(--shadow);
+            margin-bottom: 1.5rem;
+        }
+
+        .doc-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .app-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 13px;
+            border: 1px solid var(--border);
+            flex-shrink: 0;
+            background-color: #fbfcff;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 1.85rem;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            margin: 0.2rem 0 0;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .card p {
+            margin: 0 0 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 0.35rem;
+            padding: 0.65rem 1.15rem;
+            border-radius: 10px;
+            background-color: var(--accent);
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .button {
+                color: #06281e;
+            }
+        }
+
+        .button:hover {
+            background-color: var(--accent-hover);
+        }
+
+        h2 {
+            margin: 0 0 1rem;
+            font-size: 1.25rem;
+            letter-spacing: -0.01em;
+        }
+
+        .faq-item {
+            padding: 1rem 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .faq-item:first-of-type {
+            border-top: none;
+            padding-top: 0.15rem;
+        }
+
+        .faq-item:last-of-type {
+            padding-bottom: 0;
+        }
+
+        .faq-item h3 {
+            margin: 0 0 0.35rem;
+            font-size: 1.02rem;
+            color: var(--text-primary);
+        }
+
+        .faq-item p {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 0.96rem;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        footer {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 0 1.25rem 2.5rem;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.75rem;
+        }
+
+        footer a {
+            color: var(--text-muted);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 560px) {
+            .card {
+                padding: 1.4rem;
+            }
+
+            h1 {
+                font-size: 1.55rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand-link" href="/">Arthur Douillard</a>
+            <nav class="header-nav" aria-label="Zdravey navigation">
+                <a href="/zdravey/">Overview</a>
+                <a href="/zdravey/privacy/">Privacy</a>
+                <a href="/zdravey/support/" aria-current="page">Support</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="card">
+            <div class="doc-header">
+                <img class="app-icon" src="/zdravey/icon.png" alt="Zdravey app icon" width="52" height="52">
+                <div>
+                    <h1>Support</h1>
+                    <p class="subtitle">Zdravey for iPhone</p>
+                </div>
+            </div>
+            <p>Have a bug report, spotted a Bulgarian typo or audio issue, or want to suggest a feature? Send an email directly &mdash; no ticket system required.</p>
+            <a class="button" href="mailto:ar.douillard@gmail.com?subject=Zdravey%20Support">Email ar.douillard@gmail.com</a>
+        </section>
+
+        <section class="card">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h3>How does progress sync across devices?</h3>
+                <p>Zdravey syncs automatically through your personal Apple Account&rsquo;s private iCloud Key-Value Store &mdash; no login required. To trigger a manual refresh, open <strong>Settings &rarr; Sync iCloud now</strong> inside the app.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Does Zdravey work offline?</h3>
+                <p>Yes. All lessons, study guides, dictionary entries, verb conjugations, and course audio files are bundled directly inside the app, so Zdravey works 100% offline.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I back up or move my progress manually?</h3>
+                <p>Open <strong>Settings</strong> inside Zdravey to use <strong>Export JSON</strong> or <strong>Import JSON</strong>, or link a JSON backup file stored in iCloud Drive or the Files app.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Why does Pronunciation Studio ask for Microphone permission?</h3>
+                <p>Microphone access is only used to record your voice inside Pronunciation Studio so you can play it back locally and compare it with the built-in Bulgarian audio. Recordings never leave your device.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I delete my data?</h3>
+                <p>Delete the Zdravey app from your iPhone to remove all local progress and recordings. You can also turn off iCloud sync for Zdravey in iOS <strong>Settings &rarr; Apple Account &rarr; iCloud</strong>.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <span>Zdravey for iPhone &middot; Built by Arthur Douillard</span>
+        <span>
+            <a href="/zdravey/">Overview</a> &middot;
+            <a href="/zdravey/privacy/">Privacy Policy</a> &middot;
+            <a href="/">arthurdouillard.com</a>
+        </span>
+    </footer>
+</body>
+</html>
